@@ -8,7 +8,7 @@ No front-end, utilizo **JavaScript** desde a manipulação nativa do DOM até a 
 
 ### 🛠️ Tecnologias e Aprendizados
 
-[![Minhas Tecnologias](https://skillicons.dev/icons?i=js,react,python,html,css,mysql,git,github)](https://skillicons.dev)
+[![Minhas Tecnologias](https://skillicons.dev/icons?i=js,react,python,html,css,mysql,git,github,supabase,vercel)](https://skillicons.dev)
 
 
 ---
